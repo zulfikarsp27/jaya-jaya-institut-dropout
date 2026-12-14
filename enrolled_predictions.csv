@@ -1,0 +1,795 @@
+Student_Index,Course,Gender,Age_at_enrollment,Tuition_fees_up_to_date,Debtor,Scholarship_holder,Curricular_units_1st_sem_approved,Curricular_units_2nd_sem_approved,Curricular_units_2nd_sem_grade,Course_Label,Dropout_Probability,Predicted_Status,Risk_Level
+16,9238,0,18,1,0,0,1,2,11.0,Social Service,0.9667,Risiko Dropout,High
+19,9853,0,18,1,0,0,6,6,13.5,Basic Education,0.2898,Potensi Lulus (Aman),Low
+21,9556,0,20,1,0,0,7,8,11.425,Oral Hygiene,0.0608,Potensi Lulus (Aman),Low
+25,9238,0,18,1,1,1,5,4,11.0,Social Service,0.2593,Potensi Lulus (Aman),Low
+27,9085,0,18,1,0,0,5,4,13.0,Veterinary Nursing,0.0776,Potensi Lulus (Aman),Low
+29,9500,1,19,1,0,0,6,6,13.716666666666669,Nursing,0.0723,Potensi Lulus (Aman),Low
+30,9003,1,21,1,0,0,5,5,10.571428571428571,Agronomy,0.2399,Potensi Lulus (Aman),Low
+32,9147,1,18,0,0,0,3,2,13.5,Management,0.9752,Risiko Dropout,High
+45,9991,0,24,1,0,0,2,3,14.333333333333334,Management (Evening),0.9708,Risiko Dropout,High
+51,9500,0,19,1,0,1,6,6,11.833333333333334,Nursing,0.2153,Potensi Lulus (Aman),Low
+52,9773,0,20,1,0,1,4,3,11.0,Journalism & Communication,0.9364,Risiko Dropout,High
+59,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.7204,Risiko Dropout,High
+62,171,1,19,1,0,1,0,0,0.0,Animation & Multimedia Design,0.4538,Potensi Lulus (Aman),Medium
+63,9070,1,19,1,0,0,5,1,10.0,Communication Design,0.9786,Risiko Dropout,High
+64,9070,1,24,1,0,0,0,0,0.0,Communication Design,0.9879,Risiko Dropout,High
+69,9254,1,26,1,0,0,6,5,10.8,Tourism,0.2268,Potensi Lulus (Aman),Low
+70,9147,1,18,1,0,0,0,0,0.0,Management,0.9808,Risiko Dropout,High
+83,9254,1,18,1,0,0,5,3,11.333333333333334,Tourism,0.3219,Potensi Lulus (Aman),Medium
+88,9147,1,23,1,0,0,4,5,13.8,Management,0.1368,Potensi Lulus (Aman),Low
+89,9119,1,18,1,1,0,2,0,0.0,Informatics Engineering,0.9925,Risiko Dropout,High
+95,9119,1,19,1,0,0,5,3,13.25,Informatics Engineering,0.7087,Risiko Dropout,High
+98,9085,0,19,1,0,0,5,5,13.8,Veterinary Nursing,0.0573,Potensi Lulus (Aman),Low
+109,9853,0,20,1,0,0,6,3,13.0,Basic Education,0.8472,Risiko Dropout,High
+111,9147,0,18,1,0,1,3,3,11.0,Management,0.6833,Risiko Dropout,High
+115,9500,0,20,1,0,0,6,7,13.0,Nursing,0.0286,Potensi Lulus (Aman),Low
+116,9238,0,20,1,0,1,2,4,10.75,Social Service,0.5717,Risiko Dropout,High
+117,9147,0,20,1,0,0,3,3,10.666666666666666,Management,0.8073,Risiko Dropout,High
+127,9853,0,18,1,0,1,5,5,13.4,Basic Education,0.2946,Potensi Lulus (Aman),Low
+138,9500,0,20,1,0,1,5,7,12.892857142857142,Nursing,0.0583,Potensi Lulus (Aman),Low
+142,9147,0,22,0,1,0,0,0,0.0,Management,0.9912,Risiko Dropout,High
+150,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.5832,Risiko Dropout,High
+152,9853,0,18,1,0,0,3,5,10.833333333333334,Basic Education,0.9269,Risiko Dropout,High
+166,9003,0,47,1,1,0,0,0,0.0,Agronomy,0.9925,Risiko Dropout,High
+170,9085,0,28,1,0,0,4,4,10.5,Veterinary Nursing,0.4578,Risiko Dropout,High
+175,9670,0,18,1,0,1,3,4,13.5,Advertising & Marketing Mgmt,0.2617,Potensi Lulus (Aman),Low
+181,9991,0,26,1,0,1,6,6,13.166666666666666,Management (Evening),0.0498,Potensi Lulus (Aman),Low
+186,9238,0,21,0,1,0,8,4,10.0,Social Service,0.9139,Risiko Dropout,High
+191,8014,0,23,1,0,0,2,1,10.0,Social Service (Evening),0.9884,Risiko Dropout,High
+199,9500,0,35,1,0,0,3,3,11.333333333333334,Nursing,0.1356,Potensi Lulus (Aman),Low
+215,9556,0,25,1,0,0,6,8,13.3125,Oral Hygiene,0.0894,Potensi Lulus (Aman),Low
+240,9500,0,19,1,0,0,6,7,11.4625,Nursing,0.0505,Potensi Lulus (Aman),Low
+241,171,0,24,1,0,0,11,9,13.555555555555555,Animation & Multimedia Design,0.6409,Risiko Dropout,High
+250,9070,0,19,1,0,0,5,5,12.4,Communication Design,0.1252,Potensi Lulus (Aman),Low
+253,9773,0,18,1,0,0,1,0,0.0,Journalism & Communication,0.9859,Risiko Dropout,High
+257,9070,0,18,1,0,0,6,6,12.5,Communication Design,0.02,Potensi Lulus (Aman),Low
+278,9500,0,18,1,0,1,7,8,13.775,Nursing,0.0344,Potensi Lulus (Aman),Low
+286,9070,0,18,1,0,0,6,6,12.333333333333334,Communication Design,0.02,Potensi Lulus (Aman),Low
+292,9003,0,24,1,0,0,6,5,13.0,Agronomy,0.0965,Potensi Lulus (Aman),Low
+305,9670,0,19,1,0,0,4,4,11.0,Advertising & Marketing Mgmt,0.7154,Risiko Dropout,High
+319,9500,0,20,1,0,0,6,6,13.083333333333334,Nursing,0.0948,Potensi Lulus (Aman),Low
+324,9085,0,19,1,0,0,3,3,13.0,Veterinary Nursing,0.8203,Risiko Dropout,High
+328,9853,0,18,1,0,0,5,5,11.4,Basic Education,0.5473,Risiko Dropout,High
+329,9085,0,18,1,0,0,5,5,11.6,Veterinary Nursing,0.0577,Potensi Lulus (Aman),Low
+330,9853,0,18,1,0,0,5,6,12.666666666666666,Basic Education,0.7184,Risiko Dropout,High
+340,9085,0,19,1,0,0,4,3,12.0,Veterinary Nursing,0.7034,Risiko Dropout,High
+344,9147,0,26,1,0,0,4,2,12.0,Management,0.9316,Risiko Dropout,High
+346,9238,0,36,1,0,0,13,9,12.307692307692308,Social Service,0.5284,Risiko Dropout,High
+349,8014,0,20,1,0,0,5,4,11.25,Social Service (Evening),0.2354,Potensi Lulus (Aman),Low
+358,9003,0,30,1,1,1,0,0,0.0,Agronomy,0.9782,Risiko Dropout,High
+362,9147,0,20,1,0,0,3,4,11.0,Management,0.5425,Risiko Dropout,High
+364,9500,0,19,1,0,0,5,5,13.98,Nursing,0.7011,Risiko Dropout,High
+367,9085,0,19,1,0,0,1,5,11.2,Veterinary Nursing,0.4989,Risiko Dropout,High
+371,9991,0,31,1,0,1,4,4,10.833333333333334,Management (Evening),0.1987,Potensi Lulus (Aman),Low
+375,8014,0,42,1,1,0,10,10,12.8,Social Service (Evening),0.0627,Potensi Lulus (Aman),Low
+378,9853,0,18,0,0,1,7,6,13.333333333333334,Basic Education,0.3066,Potensi Lulus (Aman),Medium
+379,9085,0,21,1,0,0,5,2,13.5,Veterinary Nursing,0.9525,Risiko Dropout,High
+381,9500,0,20,1,0,0,6,8,13.75,Nursing,0.0859,Potensi Lulus (Aman),Low
+382,9238,0,19,1,0,0,3,3,10.333333333333334,Social Service,0.9387,Risiko Dropout,High
+388,9853,0,22,1,0,0,5,5,12.4,Basic Education,0.4943,Risiko Dropout,High
+390,9085,0,21,1,0,0,4,1,11.0,Veterinary Nursing,0.9767,Risiko Dropout,High
+391,9500,0,26,1,0,0,5,5,12.14,Nursing,0.8435,Risiko Dropout,High
+400,9070,0,18,1,0,1,5,4,11.2,Communication Design,0.202,Potensi Lulus (Aman),Low
+401,9254,0,20,1,0,0,3,3,10.333333333333334,Tourism,0.9589,Risiko Dropout,High
+402,9773,0,19,1,0,0,4,3,11.0,Journalism & Communication,0.9518,Risiko Dropout,High
+403,9254,0,19,1,0,0,6,4,12.75,Tourism,0.168,Potensi Lulus (Aman),Low
+427,9147,0,20,1,0,0,3,2,10.666666666666666,Management,0.9791,Risiko Dropout,High
+436,9254,0,20,1,0,1,4,6,10.5,Tourism,0.1455,Potensi Lulus (Aman),Low
+440,9556,0,18,1,0,0,0,1,16.0,Oral Hygiene,0.8438,Risiko Dropout,High
+441,9130,0,18,1,1,0,1,3,12.0,Equinculture,0.9773,Risiko Dropout,High
+449,9254,0,20,1,0,1,5,5,12.8,Tourism,0.0639,Potensi Lulus (Aman),Low
+454,9147,0,19,1,0,0,5,4,11.25,Management,0.1106,Potensi Lulus (Aman),Low
+464,9238,0,20,1,0,0,5,4,10.4,Social Service,0.2591,Potensi Lulus (Aman),Low
+466,9853,0,20,1,0,0,5,8,12.625,Basic Education,0.1546,Potensi Lulus (Aman),Low
+479,9238,0,21,1,0,1,5,5,11.8,Social Service,0.0675,Potensi Lulus (Aman),Low
+483,9085,0,20,1,0,0,6,2,13.0,Veterinary Nursing,0.6647,Risiko Dropout,High
+493,9085,0,22,1,1,0,5,4,11.4,Veterinary Nursing,0.6236,Risiko Dropout,High
+494,9853,0,18,1,0,0,6,6,12.833333333333334,Basic Education,0.2056,Potensi Lulus (Aman),Low
+500,9085,0,20,1,0,0,3,5,12.6,Veterinary Nursing,0.0646,Potensi Lulus (Aman),Low
+502,9070,0,18,0,0,0,5,4,10.833333333333334,Communication Design,0.9382,Risiko Dropout,High
+505,9500,0,27,1,0,0,4,3,12.525,Nursing,0.9783,Risiko Dropout,High
+506,33,0,26,1,0,0,7,5,13.8,Biofuel Production Technologies,0.1307,Potensi Lulus (Aman),Low
+510,9070,0,18,1,0,0,4,0,0.0,Communication Design,0.9846,Risiko Dropout,High
+526,9119,1,24,1,0,0,1,3,10.5,Informatics Engineering,0.9766,Risiko Dropout,High
+530,9147,1,19,1,0,1,3,3,11.666666666666666,Management,0.6719,Risiko Dropout,High
+541,9147,1,20,1,0,0,5,2,12.0,Management,0.9116,Risiko Dropout,High
+544,9119,1,18,1,0,1,5,5,12.6,Informatics Engineering,0.1641,Potensi Lulus (Aman),Low
+545,9147,1,20,1,0,0,4,3,11.0,Management,0.7565,Risiko Dropout,High
+546,9119,1,25,1,0,0,5,2,13.5,Informatics Engineering,0.8842,Risiko Dropout,High
+547,9670,1,22,1,1,0,6,2,14.5,Advertising & Marketing Mgmt,0.8832,Risiko Dropout,High
+548,9500,1,18,1,0,0,6,6,13.496666666666668,Nursing,0.5282,Risiko Dropout,High
+556,9147,1,20,1,0,0,3,3,12.0,Management,0.8633,Risiko Dropout,High
+558,9254,1,23,1,1,0,3,3,10.666666666666666,Tourism,0.9911,Risiko Dropout,High
+561,9130,1,20,1,0,0,2,3,12.666666666666666,Equinculture,0.9579,Risiko Dropout,High
+573,9147,1,20,1,0,0,3,5,10.833333333333334,Management,0.2471,Potensi Lulus (Aman),Low
+577,9991,0,28,1,0,1,5,5,10.2,Management (Evening),0.2586,Potensi Lulus (Aman),Low
+582,9670,0,19,1,0,0,6,6,13.285714285714286,Advertising & Marketing Mgmt,0.0559,Potensi Lulus (Aman),Low
+591,9500,0,19,1,0,0,4,5,11.7,Nursing,0.7542,Risiko Dropout,High
+593,9670,0,20,1,0,0,5,4,13.0,Advertising & Marketing Mgmt,0.4394,Potensi Lulus (Aman),Medium
+594,9003,0,20,1,1,0,6,5,14.0,Agronomy,0.1355,Potensi Lulus (Aman),Low
+609,9500,0,18,1,0,1,5,5,11.98,Nursing,0.4507,Potensi Lulus (Aman),Medium
+613,9147,0,20,1,0,0,4,5,13.2,Management,0.042,Potensi Lulus (Aman),Low
+619,9085,0,19,1,0,0,5,4,11.75,Veterinary Nursing,0.345,Potensi Lulus (Aman),Medium
+631,9853,0,19,1,0,0,5,4,13.0,Basic Education,0.5756,Risiko Dropout,High
+637,9991,0,27,1,0,0,3,4,11.4,Management (Evening),0.7875,Risiko Dropout,High
+641,9147,0,18,1,0,0,3,2,11.0,Management,0.9766,Risiko Dropout,High
+642,9147,0,18,1,0,0,2,3,12.333333333333334,Management,0.9573,Risiko Dropout,High
+643,9500,0,18,1,0,0,8,8,14.26875,Nursing,0.0464,Potensi Lulus (Aman),Low
+645,9147,0,19,1,0,1,2,3,13.333333333333334,Management,0.8841,Risiko Dropout,High
+646,9238,0,21,1,0,0,5,1,10.0,Social Service,0.9695,Risiko Dropout,High
+651,9085,0,23,0,0,0,9,6,13.5,Veterinary Nursing,0.9282,Risiko Dropout,High
+655,9238,0,19,1,1,1,5,3,10.0,Social Service,0.6378,Risiko Dropout,High
+656,9238,0,18,1,1,0,5,2,10.0,Social Service,0.9479,Risiko Dropout,High
+661,9500,0,19,1,0,0,5,6,11.708333333333334,Nursing,0.2658,Potensi Lulus (Aman),Low
+677,9853,0,18,1,0,0,5,4,12.0,Basic Education,0.8391,Risiko Dropout,High
+692,9254,1,21,1,0,0,6,4,13.0,Tourism,0.1938,Potensi Lulus (Aman),Low
+697,9254,1,20,1,0,0,3,5,10.8,Tourism,0.7064,Risiko Dropout,High
+700,9085,1,20,0,0,0,5,3,12.0,Veterinary Nursing,0.8327,Risiko Dropout,High
+718,9991,1,37,1,0,0,5,5,17.6,Management (Evening),0.3491,Potensi Lulus (Aman),Medium
+719,9670,1,18,1,0,0,5,5,12.4,Advertising & Marketing Mgmt,0.1789,Potensi Lulus (Aman),Low
+721,9254,1,23,1,0,0,6,6,12.0,Tourism,0.0364,Potensi Lulus (Aman),Low
+729,9670,1,18,1,0,0,4,5,11.2,Advertising & Marketing Mgmt,0.4097,Potensi Lulus (Aman),Medium
+736,9773,1,32,1,0,0,7,6,12.333333333333334,Journalism & Communication,0.7189,Risiko Dropout,High
+738,171,1,19,1,1,0,11,10,11.181818181818182,Animation & Multimedia Design,0.2194,Potensi Lulus (Aman),Low
+761,171,1,20,1,0,0,0,0,0.0,Animation & Multimedia Design,0.2709,Potensi Lulus (Aman),Low
+763,9147,1,40,1,1,0,1,1,10.0,Management,0.9934,Risiko Dropout,High
+765,9147,1,20,1,0,0,5,5,11.2,Management,0.0475,Potensi Lulus (Aman),Low
+766,9130,0,20,1,0,0,4,4,12.4,Equinculture,0.1091,Potensi Lulus (Aman),Low
+772,9500,0,19,1,0,0,6,7,13.294444444444444,Nursing,0.0598,Potensi Lulus (Aman),Low
+774,9085,0,19,1,0,0,4,4,12.2,Veterinary Nursing,0.6492,Risiko Dropout,High
+778,9853,0,20,1,0,0,6,6,14.333333333333334,Basic Education,0.2156,Potensi Lulus (Aman),Low
+783,9500,0,18,1,0,0,6,6,13.345,Nursing,0.5347,Risiko Dropout,High
+799,9853,0,18,1,0,0,6,4,12.75,Basic Education,0.5368,Risiko Dropout,High
+800,9070,0,22,0,0,1,6,4,12.0,Communication Design,0.6884,Risiko Dropout,High
+805,9147,0,20,1,1,0,2,3,10.0,Management,0.9826,Risiko Dropout,High
+807,9130,0,23,0,1,0,6,4,13.0,Equinculture,0.7193,Risiko Dropout,High
+809,9070,0,20,1,0,0,6,6,11.5,Communication Design,0.0587,Potensi Lulus (Aman),Low
+815,9147,0,21,1,0,0,5,3,12.666666666666666,Management,0.1969,Potensi Lulus (Aman),Low
+816,9070,0,20,1,0,0,6,6,11.5,Communication Design,0.0417,Potensi Lulus (Aman),Low
+818,9500,0,20,0,0,1,7,7,13.164285714285716,Nursing,0.4837,Risiko Dropout,High
+822,9085,0,20,1,0,0,6,6,13.2,Veterinary Nursing,0.0707,Potensi Lulus (Aman),Low
+832,9130,0,21,1,1,0,5,2,12.5,Equinculture,0.933,Risiko Dropout,High
+835,9119,1,18,1,0,0,4,2,11.0,Informatics Engineering,0.9662,Risiko Dropout,High
+837,9556,1,23,1,0,0,5,2,13.5,Oral Hygiene,0.9817,Risiko Dropout,High
+841,9147,1,22,0,0,0,4,4,14.0,Management,0.6668,Risiko Dropout,High
+848,9085,0,18,1,0,0,4,5,12.714285714285714,Veterinary Nursing,0.0802,Potensi Lulus (Aman),Low
+851,9853,0,22,1,0,0,5,4,11.25,Basic Education,0.5475,Risiko Dropout,High
+854,9119,1,18,0,1,0,0,0,0.0,Informatics Engineering,0.9934,Risiko Dropout,High
+873,9556,1,21,1,0,1,5,6,11.583333333333334,Oral Hygiene,0.2876,Potensi Lulus (Aman),Low
+898,9254,0,21,1,0,0,6,4,11.0,Tourism,0.1742,Potensi Lulus (Aman),Low
+908,9238,0,20,1,0,0,4,3,10.0,Social Service,0.9324,Risiko Dropout,High
+924,9991,0,37,1,0,0,2,3,11.333333333333334,Management (Evening),0.9745,Risiko Dropout,High
+927,8014,0,37,1,1,0,7,6,12.166666666666666,Social Service (Evening),0.1568,Potensi Lulus (Aman),Low
+928,9085,0,28,1,1,0,0,0,0.0,Veterinary Nursing,0.992,Risiko Dropout,High
+930,9147,0,18,1,0,0,1,2,12.5,Management,0.9738,Risiko Dropout,High
+934,9500,0,34,1,0,0,7,7,11.705714285714285,Nursing,0.0841,Potensi Lulus (Aman),Low
+937,9991,0,31,1,0,0,6,7,13.428571428571429,Management (Evening),0.0584,Potensi Lulus (Aman),Low
+938,9773,0,18,1,0,0,6,4,12.25,Journalism & Communication,0.1967,Potensi Lulus (Aman),Low
+942,9238,0,31,1,0,0,0,0,0.0,Social Service,0.9849,Risiko Dropout,High
+963,9119,1,18,1,0,0,2,2,12.5,Informatics Engineering,0.9805,Risiko Dropout,High
+969,9119,1,24,1,0,0,3,2,10.5,Informatics Engineering,0.99,Risiko Dropout,High
+975,9119,1,18,0,1,0,3,3,10.333333333333334,Informatics Engineering,0.9755,Risiko Dropout,High
+981,9991,1,41,1,0,1,4,5,11.4,Management (Evening),0.1184,Potensi Lulus (Aman),Low
+983,9991,1,34,1,0,0,4,4,10.833333333333334,Management (Evening),0.4341,Potensi Lulus (Aman),Medium
+996,9500,0,20,1,0,1,5,6,13.55,Nursing,0.1411,Potensi Lulus (Aman),Low
+997,9085,0,22,1,0,0,5,2,11.5,Veterinary Nursing,0.949,Risiko Dropout,High
+1031,9853,0,18,1,0,1,4,4,10.75,Basic Education,0.6353,Risiko Dropout,High
+1035,9070,0,18,1,0,1,6,6,14.0,Communication Design,0.024,Potensi Lulus (Aman),Low
+1039,9853,0,18,1,0,0,5,5,10.6,Basic Education,0.7321,Risiko Dropout,High
+1064,9853,0,18,1,1,0,5,4,11.75,Basic Education,0.8649,Risiko Dropout,High
+1072,9853,0,19,1,0,0,4,5,12.5,Basic Education,0.5955,Risiko Dropout,High
+1082,9070,0,21,1,0,0,5,4,12.6,Communication Design,0.3641,Potensi Lulus (Aman),Medium
+1088,9853,0,18,1,0,0,5,6,13.333333333333334,Basic Education,0.5376,Risiko Dropout,High
+1089,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.5854,Risiko Dropout,High
+1102,9853,0,18,1,0,0,3,4,10.25,Basic Education,0.9705,Risiko Dropout,High
+1103,9147,0,21,1,0,0,6,7,10.571428571428571,Management,0.6802,Risiko Dropout,High
+1112,9500,0,20,1,0,1,5,6,12.5,Nursing,0.1065,Potensi Lulus (Aman),Low
+1113,9991,0,25,1,0,0,3,3,11.333333333333334,Management (Evening),0.9277,Risiko Dropout,High
+1118,9556,0,25,1,0,0,7,5,11.7,Oral Hygiene,0.1079,Potensi Lulus (Aman),Low
+1120,9238,0,24,1,0,0,4,5,16.4,Social Service,0.3212,Potensi Lulus (Aman),Medium
+1132,9147,0,19,1,0,0,4,3,10.666666666666666,Management,0.6797,Risiko Dropout,High
+1141,9147,0,19,1,0,1,5,3,11.0,Management,0.2236,Potensi Lulus (Aman),Low
+1144,9147,0,20,1,0,1,3,4,12.625,Management,0.2436,Potensi Lulus (Aman),Low
+1146,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.5518,Risiko Dropout,High
+1148,9853,0,18,1,0,0,6,6,12.166666666666666,Basic Education,0.1407,Potensi Lulus (Aman),Low
+1152,9147,0,19,1,0,0,3,3,14.428571428571429,Management,0.7386,Risiko Dropout,High
+1153,9500,0,19,1,0,0,5,5,13.76,Nursing,0.6719,Risiko Dropout,High
+1155,9147,0,19,1,0,0,4,4,12.0,Management,0.0845,Potensi Lulus (Aman),Low
+1161,9500,0,32,1,0,0,4,7,12.6375,Nursing,0.5951,Risiko Dropout,High
+1173,9991,1,24,1,0,0,4,5,12.666666666666666,Management (Evening),0.1032,Potensi Lulus (Aman),Low
+1184,9500,0,19,1,0,0,6,6,11.933333333333332,Nursing,0.1374,Potensi Lulus (Aman),Low
+1186,9500,0,45,1,0,0,11,10,12.96818181818182,Nursing,0.0401,Potensi Lulus (Aman),Low
+1195,9853,0,18,1,0,0,6,7,12.714285714285714,Basic Education,0.1343,Potensi Lulus (Aman),Low
+1207,9003,0,37,1,1,0,6,6,12.9,Agronomy,0.0849,Potensi Lulus (Aman),Low
+1211,9238,0,20,1,0,1,4,5,11.5,Social Service,0.0553,Potensi Lulus (Aman),Low
+1214,9500,0,18,1,0,1,6,7,12.228571428571428,Nursing,0.0565,Potensi Lulus (Aman),Low
+1229,9085,0,21,1,1,0,8,5,12.2,Veterinary Nursing,0.8971,Risiko Dropout,High
+1242,9119,1,25,1,0,0,1,1,10.0,Informatics Engineering,0.9909,Risiko Dropout,High
+1248,9670,0,21,1,1,0,1,1,11.0,Advertising & Marketing Mgmt,0.9889,Risiko Dropout,High
+1254,9085,0,19,1,0,0,0,4,14.75,Veterinary Nursing,0.2645,Potensi Lulus (Aman),Low
+1268,9991,0,23,1,1,0,8,5,12.6,Management (Evening),0.9384,Risiko Dropout,High
+1270,9773,0,18,1,0,0,5,6,12.428571428571429,Journalism & Communication,0.0603,Potensi Lulus (Aman),Low
+1278,8014,1,24,1,0,1,4,4,11.5,Social Service (Evening),0.5524,Risiko Dropout,High
+1286,9070,1,20,1,0,1,6,5,13.8,Communication Design,0.1128,Potensi Lulus (Aman),Low
+1290,9119,1,18,1,0,1,4,6,13.625,Informatics Engineering,0.1745,Potensi Lulus (Aman),Low
+1299,9254,1,26,1,0,0,4,3,12.0,Tourism,0.9827,Risiko Dropout,High
+1314,9670,0,18,1,0,0,6,3,12.0,Advertising & Marketing Mgmt,0.396,Potensi Lulus (Aman),Medium
+1316,9085,0,19,1,0,0,3,4,11.75,Veterinary Nursing,0.4453,Potensi Lulus (Aman),Medium
+1321,9853,0,20,1,0,0,6,6,14.0,Basic Education,0.1588,Potensi Lulus (Aman),Low
+1324,9147,0,18,1,0,0,4,2,12.0,Management,0.9139,Risiko Dropout,High
+1326,9085,0,21,1,0,0,4,2,12.666666666666666,Veterinary Nursing,0.9595,Risiko Dropout,High
+1329,9085,0,18,1,0,0,4,3,13.75,Veterinary Nursing,0.9218,Risiko Dropout,High
+1333,9238,0,20,1,0,0,3,4,12.0,Social Service,0.8441,Risiko Dropout,High
+1335,9853,0,19,1,0,0,5,5,10.4,Basic Education,0.6717,Risiko Dropout,High
+1336,9500,0,27,1,0,1,6,6,11.685714285714283,Nursing,0.0697,Potensi Lulus (Aman),Low
+1337,9147,0,19,0,1,1,5,4,12.0,Management,0.6105,Risiko Dropout,High
+1347,9500,0,19,1,0,1,5,7,12.5,Nursing,0.1298,Potensi Lulus (Aman),Low
+1348,9085,0,23,0,1,0,11,8,13.333333333333334,Veterinary Nursing,0.4768,Risiko Dropout,High
+1354,9238,0,20,1,0,1,5,5,11.166666666666666,Social Service,0.0284,Potensi Lulus (Aman),Low
+1355,9085,0,20,1,0,0,6,5,12.666666666666666,Veterinary Nursing,0.0851,Potensi Lulus (Aman),Low
+1376,9147,1,18,1,0,0,5,4,12.5,Management,0.0954,Potensi Lulus (Aman),Low
+1389,9085,1,21,1,0,0,4,3,10.6,Veterinary Nursing,0.802,Risiko Dropout,High
+1396,9130,0,20,1,0,0,6,6,13.0,Equinculture,0.0618,Potensi Lulus (Aman),Low
+1400,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.3878,Potensi Lulus (Aman),Medium
+1407,9773,0,19,1,0,0,5,5,10.8,Journalism & Communication,0.3788,Potensi Lulus (Aman),Medium
+1413,9773,0,19,1,0,1,4,3,11.666666666666666,Journalism & Communication,0.8613,Risiko Dropout,High
+1421,9147,0,19,1,0,1,5,3,12.666666666666666,Management,0.2041,Potensi Lulus (Aman),Low
+1424,9130,0,18,1,0,0,4,5,13.4,Equinculture,0.102,Potensi Lulus (Aman),Low
+1427,9254,0,19,1,0,0,5,2,13.5,Tourism,0.9453,Risiko Dropout,High
+1428,9238,0,21,1,0,1,3,4,12.25,Social Service,0.584,Risiko Dropout,High
+1432,9254,0,18,1,0,1,6,5,11.0,Tourism,0.1686,Potensi Lulus (Aman),Low
+1434,9500,0,18,1,0,1,6,6,12.875,Nursing,0.1208,Potensi Lulus (Aman),Low
+1436,9119,0,19,1,1,0,2,2,11.0,Informatics Engineering,0.9879,Risiko Dropout,High
+1454,9119,1,20,1,0,0,4,4,12.25,Informatics Engineering,0.2144,Potensi Lulus (Aman),Low
+1456,9147,1,20,1,0,0,5,4,13.0,Management,0.0682,Potensi Lulus (Aman),Low
+1457,9500,1,18,1,0,0,6,6,12.041666666666666,Nursing,0.1872,Potensi Lulus (Aman),Low
+1458,9670,1,19,1,0,0,4,1,10.0,Advertising & Marketing Mgmt,0.9868,Risiko Dropout,High
+1462,9670,1,19,1,0,0,3,4,12.0,Advertising & Marketing Mgmt,0.6189,Risiko Dropout,High
+1464,9254,1,20,1,0,0,6,5,10.4,Tourism,0.3047,Potensi Lulus (Aman),Medium
+1467,9119,1,21,1,0,0,4,4,14.25,Informatics Engineering,0.4262,Potensi Lulus (Aman),Medium
+1470,9147,1,18,1,0,0,5,4,11.4,Management,0.1468,Potensi Lulus (Aman),Low
+1471,9003,1,20,1,0,0,4,5,11.5,Agronomy,0.4791,Risiko Dropout,High
+1474,9119,1,20,1,0,0,4,2,12.5,Informatics Engineering,0.9508,Risiko Dropout,High
+1487,9670,0,25,1,0,1,6,5,12.2,Advertising & Marketing Mgmt,0.0828,Potensi Lulus (Aman),Low
+1498,9003,1,28,1,0,0,5,6,12.333333333333334,Agronomy,0.0939,Potensi Lulus (Aman),Low
+1503,9500,0,35,1,0,0,5,5,10.84,Nursing,0.6838,Risiko Dropout,High
+1504,9500,0,27,1,0,0,7,7,12.457142857142856,Nursing,0.0738,Potensi Lulus (Aman),Low
+1506,9991,0,31,1,0,1,4,4,10.5,Management (Evening),0.1651,Potensi Lulus (Aman),Low
+1511,9991,1,47,1,0,0,4,4,12.5,Management (Evening),0.2934,Potensi Lulus (Aman),Low
+1518,171,1,20,1,0,1,0,0,0.0,Animation & Multimedia Design,0.2644,Potensi Lulus (Aman),Low
+1524,171,1,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.3668,Potensi Lulus (Aman),Medium
+1530,9003,0,39,1,0,0,2,3,13.0,Agronomy,0.9692,Risiko Dropout,High
+1533,9119,1,30,1,1,0,4,3,16.2,Informatics Engineering,0.9912,Risiko Dropout,High
+1535,9991,0,41,1,0,0,4,6,12.5,Management (Evening),0.54,Risiko Dropout,High
+1546,9773,0,18,0,0,0,5,5,11.8,Journalism & Communication,0.8955,Risiko Dropout,High
+1557,9147,1,18,1,1,0,0,0,0.0,Management,0.9884,Risiko Dropout,High
+1560,33,1,20,1,0,0,7,4,12.75,Biofuel Production Technologies,0.2318,Potensi Lulus (Aman),Low
+1561,9130,0,21,1,0,0,5,4,14.25,Equinculture,0.5995,Risiko Dropout,High
+1563,9130,0,20,0,1,0,3,2,11.0,Equinculture,0.9902,Risiko Dropout,High
+1564,9085,0,20,1,0,0,6,4,14.0,Veterinary Nursing,0.0708,Potensi Lulus (Aman),Low
+1568,9556,0,19,1,1,0,0,2,11.666666666666666,Oral Hygiene,0.9792,Risiko Dropout,High
+1570,8014,0,45,1,0,0,12,7,13.857142857142858,Social Service (Evening),0.0255,Potensi Lulus (Aman),Low
+1577,9991,0,28,1,0,0,4,4,13.0,Management (Evening),0.2893,Potensi Lulus (Aman),Low
+1579,171,1,18,1,0,1,0,0,0.0,Animation & Multimedia Design,0.3451,Potensi Lulus (Aman),Medium
+1581,9070,0,18,1,0,0,1,4,11.0,Communication Design,0.9464,Risiko Dropout,High
+1586,9147,0,18,1,0,0,4,4,12.25,Management,0.107,Potensi Lulus (Aman),Low
+1587,9119,1,21,1,0,0,5,3,10.8,Informatics Engineering,0.6303,Risiko Dropout,High
+1592,9147,1,18,1,0,0,4,2,10.333333333333334,Management,0.9584,Risiko Dropout,High
+1594,9147,1,19,1,0,0,2,4,11.75,Management,0.7271,Risiko Dropout,High
+1595,9670,1,19,1,0,0,4,4,11.0,Advertising & Marketing Mgmt,0.3577,Potensi Lulus (Aman),Medium
+1596,9500,1,22,1,0,0,6,6,12.5,Nursing,0.1552,Potensi Lulus (Aman),Low
+1601,9670,1,21,1,0,0,6,4,14.25,Advertising & Marketing Mgmt,0.1252,Potensi Lulus (Aman),Low
+1602,9254,1,18,1,0,0,5,3,10.333333333333334,Tourism,0.8611,Risiko Dropout,High
+1605,9003,1,20,1,1,0,11,8,11.625,Agronomy,0.2973,Potensi Lulus (Aman),Low
+1608,9773,1,18,1,0,0,6,5,13.6,Journalism & Communication,0.1546,Potensi Lulus (Aman),Low
+1611,9085,1,18,1,0,0,5,5,12.4,Veterinary Nursing,0.0519,Potensi Lulus (Aman),Low
+1633,8014,1,54,1,0,0,13,11,12.818181818181818,Social Service (Evening),0.028,Potensi Lulus (Aman),Low
+1650,9500,0,19,1,0,0,7,7,14.514285714285714,Nursing,0.0463,Potensi Lulus (Aman),Low
+1652,9991,0,27,1,0,0,5,5,14.0,Management (Evening),0.0584,Potensi Lulus (Aman),Low
+1657,9085,0,20,1,0,0,4,2,10.5,Veterinary Nursing,0.9248,Risiko Dropout,High
+1659,171,0,20,1,0,0,0,0,0.0,Animation & Multimedia Design,0.2709,Potensi Lulus (Aman),Low
+1665,9773,0,19,1,0,0,6,5,15.0,Journalism & Communication,0.1114,Potensi Lulus (Aman),Low
+1670,9991,0,25,1,0,0,4,4,11.0,Management (Evening),0.4584,Risiko Dropout,High
+1680,9119,1,19,1,0,0,3,2,14.0,Informatics Engineering,0.9846,Risiko Dropout,High
+1681,9773,1,19,1,0,0,4,3,12.666666666666666,Journalism & Communication,0.9017,Risiko Dropout,High
+1688,171,1,20,1,0,0,0,0,0.0,Animation & Multimedia Design,0.76,Risiko Dropout,High
+1693,9147,1,19,1,0,0,5,4,12.4,Management,0.0901,Potensi Lulus (Aman),Low
+1705,9119,1,18,1,0,0,2,3,11.0,Informatics Engineering,0.972,Risiko Dropout,High
+1707,9147,1,19,1,0,0,4,4,12.25,Management,0.1115,Potensi Lulus (Aman),Low
+1710,9991,0,31,1,0,0,4,7,12.0,Management (Evening),0.2289,Potensi Lulus (Aman),Low
+1713,9085,0,24,0,1,0,4,2,11.5,Veterinary Nursing,0.9888,Risiko Dropout,High
+1717,9500,1,33,1,0,1,1,1,10.0,Nursing,0.9671,Risiko Dropout,High
+1727,9130,0,20,1,0,1,4,4,10.75,Equinculture,0.4807,Risiko Dropout,High
+1733,8014,1,44,1,0,0,9,9,11.0,Social Service (Evening),0.2527,Potensi Lulus (Aman),Low
+1737,9500,1,18,1,0,0,6,7,13.75,Nursing,0.0682,Potensi Lulus (Aman),Low
+1741,9254,1,19,1,0,0,5,2,12.0,Tourism,0.9405,Risiko Dropout,High
+1750,9003,1,21,1,0,0,7,4,12.25,Agronomy,0.868,Risiko Dropout,High
+1752,9070,1,20,1,0,0,5,4,12.0,Communication Design,0.5009,Risiko Dropout,High
+1753,9119,1,20,1,0,0,0,2,10.5,Informatics Engineering,0.979,Risiko Dropout,High
+1755,9119,1,18,0,0,1,5,5,14.2,Informatics Engineering,0.4708,Risiko Dropout,High
+1756,171,1,19,1,1,0,10,10,12.272727272727272,Animation & Multimedia Design,0.2313,Potensi Lulus (Aman),Low
+1767,9254,1,26,0,0,0,8,6,13.666666666666666,Tourism,0.2159,Potensi Lulus (Aman),Low
+1769,9147,1,32,1,1,0,3,3,10.333333333333334,Management,0.9902,Risiko Dropout,High
+1770,9853,0,23,1,0,1,4,5,12.0,Basic Education,0.4894,Risiko Dropout,High
+1771,9147,0,24,1,0,0,2,4,10.0,Management,0.8747,Risiko Dropout,High
+1773,9003,1,25,1,0,0,5,4,12.0,Agronomy,0.6127,Risiko Dropout,High
+1774,9254,1,19,1,0,0,5,3,10.0,Tourism,0.7448,Risiko Dropout,High
+1780,9670,1,21,1,0,0,5,5,12.25,Advertising & Marketing Mgmt,0.1407,Potensi Lulus (Aman),Low
+1783,9147,1,19,1,1,0,4,2,12.0,Management,0.9545,Risiko Dropout,High
+1785,9147,1,25,1,0,0,3,4,11.5,Management,0.7308,Risiko Dropout,High
+1794,9500,0,21,1,0,0,4,6,12.333333333333334,Nursing,0.5059,Risiko Dropout,High
+1806,9119,1,19,1,0,1,5,3,11.5,Informatics Engineering,0.3634,Potensi Lulus (Aman),Medium
+1808,9119,1,18,0,0,1,5,4,12.0,Informatics Engineering,0.8796,Risiko Dropout,High
+1815,9003,1,24,1,1,0,6,6,13.727272727272728,Agronomy,0.1174,Potensi Lulus (Aman),Low
+1820,9085,0,19,0,0,0,5,3,11.666666666666666,Veterinary Nursing,0.9309,Risiko Dropout,High
+1821,9500,0,19,1,0,1,4,5,11.1,Nursing,0.6102,Risiko Dropout,High
+1822,9147,0,19,1,0,0,1,0,0.0,Management,0.9807,Risiko Dropout,High
+1827,9085,0,21,1,0,0,3,2,10.5,Veterinary Nursing,0.98,Risiko Dropout,High
+1829,9147,0,18,1,0,1,4,5,12.0,Management,0.0421,Potensi Lulus (Aman),Low
+1837,9500,0,39,1,0,0,5,5,12.16,Nursing,0.6921,Risiko Dropout,High
+1843,9147,1,20,1,1,0,5,5,11.4,Management,0.2537,Potensi Lulus (Aman),Low
+1849,9254,1,19,1,0,0,3,4,11.0,Tourism,0.9388,Risiko Dropout,High
+1859,9991,1,27,1,0,0,2,2,12.5,Management (Evening),0.9666,Risiko Dropout,High
+1861,9119,1,34,1,0,0,0,1,11.0,Informatics Engineering,0.9906,Risiko Dropout,High
+1880,9119,1,41,1,1,0,5,6,14.636363636363637,Informatics Engineering,0.6467,Risiko Dropout,High
+1884,9500,0,48,1,0,0,4,3,11.725,Nursing,0.9723,Risiko Dropout,High
+1893,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.2212,Potensi Lulus (Aman),Low
+1895,9070,0,19,1,0,0,2,3,11.0,Communication Design,0.9587,Risiko Dropout,High
+1896,9085,0,21,1,0,0,4,2,11.5,Veterinary Nursing,0.9721,Risiko Dropout,High
+1908,9853,0,19,1,0,0,5,5,11.0,Basic Education,0.5667,Risiko Dropout,High
+1919,9670,0,20,1,1,0,5,5,14.6,Advertising & Marketing Mgmt,0.1781,Potensi Lulus (Aman),Low
+1920,9085,0,20,1,0,0,5,2,13.5,Veterinary Nursing,0.9401,Risiko Dropout,High
+1922,9853,0,18,1,0,0,5,3,10.0,Basic Education,0.9172,Risiko Dropout,High
+1928,9070,0,18,0,0,1,5,5,13.0,Communication Design,0.4135,Potensi Lulus (Aman),Medium
+1954,9500,0,17,1,0,0,5,5,12.46,Nursing,0.8064,Risiko Dropout,High
+1956,9238,0,18,1,0,0,5,2,11.5,Social Service,0.9419,Risiko Dropout,High
+1959,9085,0,24,0,1,0,8,6,13.0,Veterinary Nursing,0.8747,Risiko Dropout,High
+1961,9500,0,20,1,0,1,0,0,0.0,Nursing,0.9565,Risiko Dropout,High
+1967,9085,0,18,1,0,0,3,5,11.6,Veterinary Nursing,0.0943,Potensi Lulus (Aman),Low
+1968,9853,0,18,1,1,0,4,3,10.666666666666666,Basic Education,0.9752,Risiko Dropout,High
+1970,9238,0,20,1,1,0,8,3,11.0,Social Service,0.9496,Risiko Dropout,High
+1976,9500,0,19,1,0,0,4,7,12.62142857142857,Nursing,0.213,Potensi Lulus (Aman),Low
+1978,9085,0,20,1,0,0,6,3,13.0,Veterinary Nursing,0.4014,Potensi Lulus (Aman),Medium
+1987,9991,0,34,1,0,0,0,0,0.0,Management (Evening),0.9889,Risiko Dropout,High
+1989,9670,0,18,1,0,0,4,5,12.2,Advertising & Marketing Mgmt,0.2633,Potensi Lulus (Aman),Low
+1992,8014,0,25,1,1,0,6,4,11.75,Social Service (Evening),0.5166,Risiko Dropout,High
+2018,9254,0,21,1,0,0,5,5,13.0,Tourism,0.0612,Potensi Lulus (Aman),Low
+2024,9991,0,34,1,0,0,2,4,11.75,Management (Evening),0.8067,Risiko Dropout,High
+2027,171,1,17,1,0,0,0,0,0.0,Animation & Multimedia Design,0.6864,Risiko Dropout,High
+2035,9500,1,22,1,0,0,3,4,14.375,Nursing,0.9005,Risiko Dropout,High
+2053,9500,0,19,1,0,0,5,6,13.066666666666668,Nursing,0.4008,Potensi Lulus (Aman),Medium
+2057,9085,0,20,1,0,0,6,2,12.0,Veterinary Nursing,0.6181,Risiko Dropout,High
+2068,9853,0,19,1,0,0,5,5,11.0,Basic Education,0.7106,Risiko Dropout,High
+2091,9085,0,21,1,0,0,5,3,11.333333333333334,Veterinary Nursing,0.2322,Potensi Lulus (Aman),Low
+2100,9773,0,21,1,0,0,5,5,11.833333333333334,Journalism & Communication,0.1345,Potensi Lulus (Aman),Low
+2105,9500,0,18,1,0,1,5,2,13.4,Nursing,0.9248,Risiko Dropout,High
+2106,9070,0,18,1,0,0,1,4,12.5,Communication Design,0.8667,Risiko Dropout,High
+2108,9085,0,18,1,0,0,2,3,11.8,Veterinary Nursing,0.9494,Risiko Dropout,High
+2110,9085,0,19,1,0,0,1,3,15.333333333333334,Veterinary Nursing,0.9125,Risiko Dropout,High
+2119,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.6015,Risiko Dropout,High
+2130,9085,0,18,1,0,0,6,4,12.75,Veterinary Nursing,0.145,Potensi Lulus (Aman),Low
+2140,9500,0,18,1,0,0,7,7,12.728571428571428,Nursing,0.088,Potensi Lulus (Aman),Low
+2145,9130,0,18,0,1,0,5,5,14.166666666666666,Equinculture,0.7769,Risiko Dropout,High
+2151,9085,0,21,1,0,0,3,5,12.333333333333334,Veterinary Nursing,0.5277,Risiko Dropout,High
+2156,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.3745,Potensi Lulus (Aman),Medium
+2184,9238,0,19,1,0,0,1,2,10.5,Social Service,0.9751,Risiko Dropout,High
+2186,9070,0,18,1,0,1,6,5,11.142857142857142,Communication Design,0.2158,Potensi Lulus (Aman),Low
+2190,171,1,18,1,0,1,0,0,0.0,Animation & Multimedia Design,0.3067,Potensi Lulus (Aman),Medium
+2193,9119,1,18,1,0,0,3,3,11.0,Informatics Engineering,0.9305,Risiko Dropout,High
+2195,9773,1,19,1,0,1,4,6,12.285714285714286,Journalism & Communication,0.0744,Potensi Lulus (Aman),Low
+2196,9147,1,20,1,0,0,2,4,12.25,Management,0.769,Risiko Dropout,High
+2197,9070,1,19,1,0,0,3,4,10.333333333333334,Communication Design,0.951,Risiko Dropout,High
+2205,9119,1,20,1,0,1,6,6,14.125,Informatics Engineering,0.1702,Potensi Lulus (Aman),Low
+2207,9147,1,22,1,0,0,0,3,13.333333333333334,Management,0.9433,Risiko Dropout,High
+2208,9147,1,22,1,0,1,3,3,10.571428571428571,Management,0.8142,Risiko Dropout,High
+2212,9119,1,19,1,0,0,5,3,12.0,Informatics Engineering,0.7782,Risiko Dropout,High
+2215,9773,1,19,1,0,0,5,8,11.0,Journalism & Communication,0.5828,Risiko Dropout,High
+2222,9119,1,18,1,0,0,4,3,11.666666666666666,Informatics Engineering,0.7847,Risiko Dropout,High
+2234,9254,1,18,1,0,1,3,4,12.0,Tourism,0.7388,Risiko Dropout,High
+2236,9254,1,19,1,0,0,4,2,13.0,Tourism,0.9677,Risiko Dropout,High
+2238,9130,1,24,1,0,0,6,3,11.333333333333334,Equinculture,0.7765,Risiko Dropout,High
+2239,9085,1,25,0,1,0,0,0,0.0,Veterinary Nursing,0.9936,Risiko Dropout,High
+2241,9991,1,37,1,0,0,4,3,11.333333333333334,Management (Evening),0.9131,Risiko Dropout,High
+2242,9119,1,19,1,0,0,5,2,10.5,Informatics Engineering,0.9129,Risiko Dropout,High
+2246,9500,1,19,1,0,1,6,6,12.416666666666666,Nursing,0.0523,Potensi Lulus (Aman),Low
+2247,9500,1,21,1,0,1,0,0,0.0,Nursing,0.9568,Risiko Dropout,High
+2257,9003,1,20,1,0,0,3,2,11.5,Agronomy,0.9782,Risiko Dropout,High
+2260,9670,1,19,1,0,1,6,6,12.714285714285714,Advertising & Marketing Mgmt,0.0232,Potensi Lulus (Aman),Low
+2264,9853,1,42,1,0,0,5,5,11.8,Basic Education,0.593,Risiko Dropout,High
+2265,9085,1,21,0,0,0,5,4,14.8,Veterinary Nursing,0.7917,Risiko Dropout,High
+2278,9070,1,19,1,0,0,5,3,11.0,Communication Design,0.8532,Risiko Dropout,High
+2281,9003,1,21,1,0,0,4,4,10.5,Agronomy,0.8057,Risiko Dropout,High
+2284,9070,1,20,1,0,0,6,4,11.5,Communication Design,0.1619,Potensi Lulus (Aman),Low
+2288,9119,1,19,1,0,0,4,2,11.5,Informatics Engineering,0.939,Risiko Dropout,High
+2300,9119,1,23,1,0,0,3,1,14.0,Informatics Engineering,0.9889,Risiko Dropout,High
+2301,9070,1,18,1,0,0,6,5,10.8,Communication Design,0.2713,Potensi Lulus (Aman),Low
+2302,9147,1,22,1,1,1,5,2,11.0,Management,0.8843,Risiko Dropout,High
+2303,9119,1,19,1,0,0,5,5,14.714285714285714,Informatics Engineering,0.3261,Potensi Lulus (Aman),Medium
+2305,9070,1,22,1,0,1,6,6,12.166666666666666,Communication Design,0.0354,Potensi Lulus (Aman),Low
+2321,9070,1,38,1,0,0,5,4,16.5,Communication Design,0.4126,Potensi Lulus (Aman),Medium
+2323,9500,1,27,1,0,0,7,7,14.085714285714284,Nursing,0.0695,Potensi Lulus (Aman),Low
+2326,9119,1,19,1,0,0,0,1,10.0,Informatics Engineering,0.985,Risiko Dropout,High
+2339,9119,1,20,1,0,0,5,5,13.714285714285714,Informatics Engineering,0.1216,Potensi Lulus (Aman),Low
+2341,9119,1,18,1,0,0,4,3,14.666666666666666,Informatics Engineering,0.8935,Risiko Dropout,High
+2346,9670,1,19,1,0,0,4,4,13.25,Advertising & Marketing Mgmt,0.6486,Risiko Dropout,High
+2360,9119,1,24,1,1,0,1,1,11.0,Informatics Engineering,0.9919,Risiko Dropout,High
+2363,9119,1,22,1,0,0,0,2,11.666666666666666,Informatics Engineering,0.9775,Risiko Dropout,High
+2364,9003,1,19,1,0,1,4,4,12.5,Agronomy,0.3631,Potensi Lulus (Aman),Medium
+2366,171,1,23,1,1,0,13,11,11.909090909090908,Animation & Multimedia Design,0.9383,Risiko Dropout,High
+2368,9773,1,29,0,0,0,6,5,13.8,Journalism & Communication,0.8467,Risiko Dropout,High
+2370,9003,1,20,1,0,0,6,5,11.77777777777778,Agronomy,0.1212,Potensi Lulus (Aman),Low
+2372,171,1,22,1,0,0,0,0,0.0,Animation & Multimedia Design,0.7462,Risiko Dropout,High
+2373,9670,1,20,1,0,0,5,6,12.0,Advertising & Marketing Mgmt,0.0702,Potensi Lulus (Aman),Low
+2374,9130,1,24,1,0,0,4,3,12.0,Equinculture,0.7969,Risiko Dropout,High
+2383,9003,1,21,1,1,0,10,9,11.444444444444445,Agronomy,0.804,Risiko Dropout,High
+2384,9119,1,20,1,0,0,4,0,0.0,Informatics Engineering,0.9853,Risiko Dropout,High
+2386,9773,1,22,1,0,0,5,3,10.666666666666666,Journalism & Communication,0.8389,Risiko Dropout,High
+2392,9147,1,18,1,0,0,2,3,12.333333333333334,Management,0.9554,Risiko Dropout,High
+2395,9773,1,22,1,0,0,3,3,12.333333333333334,Journalism & Communication,0.9639,Risiko Dropout,High
+2397,9773,1,19,1,0,0,5,5,12.4,Journalism & Communication,0.2063,Potensi Lulus (Aman),Low
+2412,9991,0,43,1,0,0,3,4,12.5,Management (Evening),0.7319,Risiko Dropout,High
+2419,9003,1,24,1,0,0,7,5,13.4,Agronomy,0.1675,Potensi Lulus (Aman),Low
+2433,9119,1,18,1,0,0,4,3,13.0,Informatics Engineering,0.8914,Risiko Dropout,High
+2434,9085,1,21,1,0,0,0,3,11.666666666666666,Veterinary Nursing,0.9646,Risiko Dropout,High
+2441,8014,1,39,1,0,0,5,3,11.0,Social Service (Evening),0.776,Risiko Dropout,High
+2445,9500,1,34,1,0,0,6,4,12.6,Nursing,0.6278,Risiko Dropout,High
+2450,171,1,18,0,1,0,0,0,0.0,Animation & Multimedia Design,0.9419,Risiko Dropout,High
+2453,171,1,21,1,0,0,12,11,13.083333333333334,Animation & Multimedia Design,0.0694,Potensi Lulus (Aman),Low
+2457,9147,1,27,1,0,0,3,1,13.0,Management,0.9831,Risiko Dropout,High
+2466,9119,1,18,1,0,0,4,1,16.0,Informatics Engineering,0.9776,Risiko Dropout,High
+2467,9003,1,20,1,0,1,5,6,12.3,Agronomy,0.0512,Potensi Lulus (Aman),Low
+2470,9130,1,19,1,0,0,5,2,11.0,Equinculture,0.9596,Risiko Dropout,High
+2477,9254,1,23,1,0,0,6,5,12.2,Tourism,0.1191,Potensi Lulus (Aman),Low
+2480,171,1,22,1,0,0,0,0,0.0,Animation & Multimedia Design,0.7758,Risiko Dropout,High
+2488,9147,1,20,1,0,0,3,2,12.5,Management,0.9747,Risiko Dropout,High
+2490,9773,1,20,1,0,0,3,4,10.25,Journalism & Communication,0.8091,Risiko Dropout,High
+2491,9147,1,19,1,0,0,5,2,13.5,Management,0.8015,Risiko Dropout,High
+2511,9500,0,18,1,0,0,4,5,12.419999999999998,Nursing,0.848,Risiko Dropout,High
+2515,9119,1,20,1,0,0,4,1,10.0,Informatics Engineering,0.9751,Risiko Dropout,High
+2533,9130,0,18,1,0,1,6,6,13.0,Equinculture,0.0679,Potensi Lulus (Aman),Low
+2535,9853,0,19,1,0,0,5,4,10.75,Basic Education,0.8242,Risiko Dropout,High
+2536,9130,0,19,1,0,0,5,5,15.142857142857142,Equinculture,0.0735,Potensi Lulus (Aman),Low
+2544,9003,0,19,1,0,0,3,4,11.5,Agronomy,0.8839,Risiko Dropout,High
+2551,9070,0,20,1,0,1,6,6,14.333333333333334,Communication Design,0.0319,Potensi Lulus (Aman),Low
+2554,9119,1,18,1,1,0,3,3,11.333333333333334,Informatics Engineering,0.9721,Risiko Dropout,High
+2555,9119,1,18,1,0,0,4,2,10.5,Informatics Engineering,0.9274,Risiko Dropout,High
+2557,171,0,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.516,Risiko Dropout,High
+2558,9147,0,19,1,0,0,5,2,10.666666666666666,Management,0.701,Risiko Dropout,High
+2563,9238,0,20,1,0,0,1,0,0.0,Social Service,0.9775,Risiko Dropout,High
+2567,8014,0,26,1,0,0,3,5,11.2,Social Service (Evening),0.67,Risiko Dropout,High
+2568,9147,0,41,1,1,0,5,5,12.2,Management,0.2573,Potensi Lulus (Aman),Low
+2583,9991,0,26,1,0,0,4,4,11.25,Management (Evening),0.3166,Potensi Lulus (Aman),Medium
+2586,9147,0,21,1,0,0,3,3,12.666666666666666,Management,0.7608,Risiko Dropout,High
+2587,9147,0,24,1,0,0,2,1,11.0,Management,0.9863,Risiko Dropout,High
+2589,9853,0,18,1,0,0,5,5,12.2,Basic Education,0.4446,Potensi Lulus (Aman),Medium
+2591,9853,0,22,0,1,0,6,6,13.166666666666666,Basic Education,0.7374,Risiko Dropout,High
+2594,9147,0,23,1,0,0,2,1,12.0,Management,0.9854,Risiko Dropout,High
+2598,9085,0,21,1,0,0,2,4,12.0,Veterinary Nursing,0.6903,Risiko Dropout,High
+2599,9853,0,18,1,0,0,5,5,12.0,Basic Education,0.5043,Risiko Dropout,High
+2601,9254,0,22,1,0,0,4,3,11.333333333333334,Tourism,0.9412,Risiko Dropout,High
+2620,9070,0,29,1,0,0,9,10,11.9,Communication Design,0.0569,Potensi Lulus (Aman),Low
+2627,9500,1,19,1,0,0,7,7,12.2,Nursing,0.0449,Potensi Lulus (Aman),Low
+2628,9147,1,18,1,0,1,4,4,11.75,Management,0.0711,Potensi Lulus (Aman),Low
+2629,9991,1,28,1,0,0,4,5,14.333333333333334,Management (Evening),0.1599,Potensi Lulus (Aman),Low
+2634,9670,1,20,1,0,0,6,4,13.0,Advertising & Marketing Mgmt,0.1914,Potensi Lulus (Aman),Low
+2646,9070,1,26,1,0,0,7,7,12.142857142857142,Communication Design,0.1774,Potensi Lulus (Aman),Low
+2650,9500,1,20,1,0,0,5,8,13.22222222222222,Nursing,0.2735,Potensi Lulus (Aman),Low
+2657,9853,1,20,1,0,1,6,6,12.5,Basic Education,0.0434,Potensi Lulus (Aman),Low
+2668,9500,1,43,1,0,0,7,7,11.635714285714286,Nursing,0.0887,Potensi Lulus (Aman),Low
+2670,9119,1,18,1,1,0,4,5,11.285714285714286,Informatics Engineering,0.6919,Risiko Dropout,High
+2673,9991,1,40,1,0,0,3,4,12.5,Management (Evening),0.7018,Risiko Dropout,High
+2675,9254,1,27,1,0,0,6,4,11.25,Tourism,0.2495,Potensi Lulus (Aman),Low
+2678,9003,1,26,1,1,0,0,0,0.0,Agronomy,0.9911,Risiko Dropout,High
+2685,9119,1,20,1,0,0,5,3,12.0,Informatics Engineering,0.6567,Risiko Dropout,High
+2686,9147,1,20,1,0,0,5,3,10.0,Management,0.2336,Potensi Lulus (Aman),Low
+2688,9119,1,20,1,1,0,0,0,0.0,Informatics Engineering,0.986,Risiko Dropout,High
+2695,9500,1,30,1,1,0,4,6,13.5,Nursing,0.9019,Risiko Dropout,High
+2697,9670,1,21,0,1,0,4,4,13.4,Advertising & Marketing Mgmt,0.8714,Risiko Dropout,High
+2704,9670,1,19,1,0,0,0,0,0.0,Advertising & Marketing Mgmt,0.9825,Risiko Dropout,High
+2709,9556,0,25,1,0,0,7,7,12.042857142857144,Oral Hygiene,0.1285,Potensi Lulus (Aman),Low
+2716,9556,0,26,1,0,1,0,0,0.0,Oral Hygiene,0.9755,Risiko Dropout,High
+2721,9147,0,19,1,0,0,3,4,11.75,Management,0.5246,Risiko Dropout,High
+2722,9085,0,21,1,0,0,4,3,13.666666666666666,Veterinary Nursing,0.9196,Risiko Dropout,High
+2725,9130,0,21,1,0,0,1,2,10.5,Equinculture,0.9806,Risiko Dropout,High
+2728,9085,0,26,0,0,0,6,5,14.5,Veterinary Nursing,0.7435,Risiko Dropout,High
+2732,9500,0,20,1,0,0,7,7,14.014285714285714,Nursing,0.0522,Potensi Lulus (Aman),Low
+2733,9238,0,18,1,0,0,2,3,13.333333333333334,Social Service,0.9251,Risiko Dropout,High
+2746,9500,1,20,1,1,0,7,6,11.808333333333332,Nursing,0.3007,Potensi Lulus (Aman),Medium
+2758,9003,1,23,1,0,0,0,0,0.0,Agronomy,0.9884,Risiko Dropout,High
+2759,9003,1,20,1,0,0,4,4,12.0,Agronomy,0.7263,Risiko Dropout,High
+2761,8014,0,45,1,0,0,8,6,10.833333333333334,Social Service (Evening),0.0977,Potensi Lulus (Aman),Low
+2762,8014,0,26,1,0,1,3,3,11.666666666666666,Social Service (Evening),0.9399,Risiko Dropout,High
+2764,9991,0,25,1,0,0,3,3,11.25,Management (Evening),0.9267,Risiko Dropout,High
+2772,9500,1,19,1,0,0,5,5,12.858,Nursing,0.792,Risiko Dropout,High
+2774,9500,0,19,1,0,1,5,7,11.242857142857142,Nursing,0.1564,Potensi Lulus (Aman),Low
+2776,171,0,18,1,0,1,0,0,0.0,Animation & Multimedia Design,0.257,Potensi Lulus (Aman),Low
+2777,9670,0,19,1,0,0,4,5,12.6,Advertising & Marketing Mgmt,0.2331,Potensi Lulus (Aman),Low
+2782,9773,0,23,1,0,0,3,2,11.0,Journalism & Communication,0.9861,Risiko Dropout,High
+2783,9238,0,20,1,0,0,5,6,12.666666666666666,Social Service,0.0525,Potensi Lulus (Aman),Low
+2787,9670,1,19,1,0,0,3,4,11.0,Advertising & Marketing Mgmt,0.7174,Risiko Dropout,High
+2794,9991,1,29,1,0,0,0,0,0.0,Management (Evening),0.9916,Risiko Dropout,High
+2807,9670,0,18,1,0,0,6,6,14.142857142857142,Advertising & Marketing Mgmt,0.0612,Potensi Lulus (Aman),Low
+2809,9500,0,19,1,0,0,4,6,12.116666666666667,Nursing,0.6125,Risiko Dropout,High
+2817,9147,0,19,1,0,1,4,4,13.857142857142858,Management,0.0547,Potensi Lulus (Aman),Low
+2819,9773,0,18,1,0,0,0,3,11.0,Journalism & Communication,0.9582,Risiko Dropout,High
+2823,9670,0,19,1,0,1,6,5,14.6,Advertising & Marketing Mgmt,0.0458,Potensi Lulus (Aman),Low
+2824,9500,0,19,1,0,0,5,5,13.7,Nursing,0.6303,Risiko Dropout,High
+2828,9070,0,18,1,0,0,6,6,12.833333333333334,Communication Design,0.0613,Potensi Lulus (Aman),Low
+2831,9147,0,18,1,0,0,5,4,11.0,Management,0.1698,Potensi Lulus (Aman),Low
+2832,9003,0,34,0,1,0,6,6,12.833333333333334,Agronomy,0.2831,Potensi Lulus (Aman),Low
+2833,9670,0,22,1,0,0,3,2,11.0,Advertising & Marketing Mgmt,0.9827,Risiko Dropout,High
+2837,9147,0,50,1,0,0,3,5,12.2,Management,0.1144,Potensi Lulus (Aman),Low
+2840,9085,0,25,1,0,1,3,2,11.333333333333334,Veterinary Nursing,0.9613,Risiko Dropout,High
+2844,9991,0,50,1,0,0,2,3,11.0,Management (Evening),0.9833,Risiko Dropout,High
+2859,8014,0,48,1,0,0,5,4,12.5,Social Service (Evening),0.3886,Potensi Lulus (Aman),Medium
+2868,9147,0,41,1,0,0,4,5,13.0,Management,0.1513,Potensi Lulus (Aman),Low
+2872,9991,0,28,1,0,0,6,9,11.333333333333334,Management (Evening),0.4433,Potensi Lulus (Aman),Medium
+2875,9147,0,53,1,0,0,15,12,11.666666666666666,Management,0.036,Potensi Lulus (Aman),Low
+2877,8014,0,49,1,0,0,5,4,11.5,Social Service (Evening),0.5696,Risiko Dropout,High
+2881,9238,0,22,1,0,0,8,5,11.2,Social Service,0.1946,Potensi Lulus (Aman),Low
+2896,9991,0,40,1,0,0,4,5,12.0,Management (Evening),0.167,Potensi Lulus (Aman),Low
+2900,9991,0,36,1,0,0,11,12,11.4375,Management (Evening),0.0501,Potensi Lulus (Aman),Low
+2915,8014,0,48,1,0,1,6,5,11.8,Social Service (Evening),0.0945,Potensi Lulus (Aman),Low
+2921,8014,0,34,1,0,0,4,0,0.0,Social Service (Evening),0.9872,Risiko Dropout,High
+2929,9500,0,19,1,0,0,1,1,13.67,Nursing,0.9652,Risiko Dropout,High
+2938,9991,0,34,1,0,0,4,4,10.75,Management (Evening),0.5039,Risiko Dropout,High
+2941,9556,0,28,1,0,0,7,8,12.3,Oral Hygiene,0.0435,Potensi Lulus (Aman),Low
+2952,9670,0,35,1,0,0,5,3,12.333333333333334,Advertising & Marketing Mgmt,0.2337,Potensi Lulus (Aman),Low
+2967,9500,0,18,1,0,0,0,0,0.0,Nursing,0.9721,Risiko Dropout,High
+2972,9085,0,18,1,0,0,3,4,13.0,Veterinary Nursing,0.3784,Potensi Lulus (Aman),Medium
+2986,9853,0,20,1,0,0,4,4,11.5,Basic Education,0.821,Risiko Dropout,High
+2989,9254,0,18,1,0,0,4,5,11.2,Tourism,0.4265,Potensi Lulus (Aman),Medium
+2997,9147,0,20,1,0,0,4,4,11.5,Management,0.0916,Potensi Lulus (Aman),Low
+3000,9500,0,24,1,0,0,7,7,12.714285714285714,Nursing,0.0558,Potensi Lulus (Aman),Low
+3007,9147,0,19,1,0,1,2,4,11.75,Management,0.4008,Potensi Lulus (Aman),Medium
+3026,9773,0,18,1,0,0,6,6,12.571428571428571,Journalism & Communication,0.0568,Potensi Lulus (Aman),Low
+3041,9500,0,18,1,0,0,6,7,12.757142857142856,Nursing,0.1014,Potensi Lulus (Aman),Low
+3046,9085,0,19,1,0,0,3,4,10.25,Veterinary Nursing,0.6813,Risiko Dropout,High
+3051,9147,0,19,1,0,0,2,3,10.857142857142858,Management,0.9614,Risiko Dropout,High
+3060,9773,0,19,1,0,0,6,6,14.0,Journalism & Communication,0.0524,Potensi Lulus (Aman),Low
+3067,9500,0,19,1,0,0,5,5,11.9,Nursing,0.6924,Risiko Dropout,High
+3070,9670,1,20,1,0,1,6,4,10.571428571428571,Advertising & Marketing Mgmt,0.2544,Potensi Lulus (Aman),Low
+3073,9119,1,33,1,0,0,4,3,13.666666666666666,Informatics Engineering,0.8519,Risiko Dropout,High
+3075,9670,1,20,1,0,0,5,5,11.6,Advertising & Marketing Mgmt,0.2269,Potensi Lulus (Aman),Low
+3077,9119,1,27,0,1,0,0,0,0.0,Informatics Engineering,0.9948,Risiko Dropout,High
+3085,9147,0,33,1,0,0,6,4,12.0,Management,0.3082,Potensi Lulus (Aman),Medium
+3091,9853,0,20,1,0,1,5,5,12.833333333333334,Basic Education,0.3466,Potensi Lulus (Aman),Medium
+3098,9238,0,19,1,0,0,5,6,11.666666666666666,Social Service,0.0531,Potensi Lulus (Aman),Low
+3108,9773,0,18,1,0,0,6,6,12.5,Journalism & Communication,0.0654,Potensi Lulus (Aman),Low
+3113,9670,0,19,1,0,0,5,5,12.375,Advertising & Marketing Mgmt,0.0804,Potensi Lulus (Aman),Low
+3119,9085,0,21,1,0,0,3,3,13.333333333333334,Veterinary Nursing,0.745,Risiko Dropout,High
+3122,9670,0,19,1,0,1,3,4,11.75,Advertising & Marketing Mgmt,0.3313,Potensi Lulus (Aman),Medium
+3126,9238,0,21,1,0,0,6,3,11.666666666666666,Social Service,0.2827,Potensi Lulus (Aman),Low
+3133,9500,0,21,1,0,0,6,8,13.8375,Nursing,0.1436,Potensi Lulus (Aman),Low
+3134,9500,0,18,1,0,0,7,5,13.2,Nursing,0.1809,Potensi Lulus (Aman),Low
+3139,9853,0,19,1,0,1,5,4,11.5,Basic Education,0.5938,Risiko Dropout,High
+3147,9500,0,20,1,0,0,5,6,11.77142857142857,Nursing,0.2382,Potensi Lulus (Aman),Low
+3148,9147,0,20,1,0,0,5,4,10.75,Management,0.1683,Potensi Lulus (Aman),Low
+3150,9130,0,20,1,0,0,4,2,13.0,Equinculture,0.8621,Risiko Dropout,High
+3154,9500,0,18,1,0,0,6,6,11.783333333333331,Nursing,0.0406,Potensi Lulus (Aman),Low
+3155,9147,0,18,1,0,0,2,3,11.333333333333334,Management,0.9477,Risiko Dropout,High
+3158,9254,1,21,1,0,0,6,3,14.666666666666666,Tourism,0.5703,Risiko Dropout,High
+3159,9070,1,20,1,0,1,3,2,11.333333333333334,Communication Design,0.9498,Risiko Dropout,High
+3174,9238,0,19,1,0,1,5,6,10.833333333333334,Social Service,0.0595,Potensi Lulus (Aman),Low
+3179,9500,1,19,1,0,1,5,5,11.2,Nursing,0.5548,Risiko Dropout,High
+3183,9119,1,28,1,0,0,4,4,11.0,Informatics Engineering,0.7308,Risiko Dropout,High
+3192,9147,1,21,1,0,0,3,3,11.0,Management,0.8964,Risiko Dropout,High
+3194,9991,1,24,1,1,0,7,9,12.555555555555555,Management (Evening),0.5506,Risiko Dropout,High
+3196,9003,1,23,1,0,0,5,5,12.142857142857142,Agronomy,0.1972,Potensi Lulus (Aman),Low
+3202,9773,1,20,1,0,0,6,3,12.0,Journalism & Communication,0.5279,Risiko Dropout,High
+3211,171,1,18,1,0,0,0,0,0.0,Animation & Multimedia Design,0.7538,Risiko Dropout,High
+3218,8014,0,23,1,0,0,9,7,11.571428571428571,Social Service (Evening),0.8219,Risiko Dropout,High
+3227,9085,0,23,1,0,0,4,4,12.2,Veterinary Nursing,0.6473,Risiko Dropout,High
+3231,9147,0,39,1,0,0,4,4,11.5,Management,0.221,Potensi Lulus (Aman),Low
+3237,9670,0,22,1,0,0,3,4,12.0,Advertising & Marketing Mgmt,0.464,Risiko Dropout,High
+3240,9991,0,30,1,0,0,3,5,10.4,Management (Evening),0.4559,Risiko Dropout,High
+3267,9991,0,35,1,0,1,3,5,11.8,Management (Evening),0.0882,Potensi Lulus (Aman),Low
+3273,9500,0,26,1,0,0,6,6,12.0,Nursing,0.1022,Potensi Lulus (Aman),Low
+3282,9147,0,30,1,0,0,9,9,11.6,Management,0.1915,Potensi Lulus (Aman),Low
+3284,9991,1,25,1,1,0,4,4,12.0,Management (Evening),0.6713,Risiko Dropout,High
+3293,9500,0,18,1,0,0,7,7,13.68142857142857,Nursing,0.0507,Potensi Lulus (Aman),Low
+3294,9500,0,23,1,0,0,6,6,12.616666666666667,Nursing,0.0509,Potensi Lulus (Aman),Low
+3296,9500,0,18,1,0,1,5,6,12.8,Nursing,0.1516,Potensi Lulus (Aman),Low
+3312,9070,0,31,1,1,0,5,6,10.166666666666666,Communication Design,0.4973,Risiko Dropout,High
+3313,9254,1,20,1,0,0,6,5,12.4,Tourism,0.0907,Potensi Lulus (Aman),Low
+3325,171,1,19,1,0,0,5,2,10.0,Animation & Multimedia Design,0.9737,Risiko Dropout,High
+3328,9119,1,34,1,1,1,1,2,11.0,Informatics Engineering,0.9843,Risiko Dropout,High
+3329,9147,1,21,1,0,0,5,3,11.428571428571429,Management,0.2252,Potensi Lulus (Aman),Low
+3335,9773,1,21,1,0,0,0,1,10.0,Journalism & Communication,0.9818,Risiko Dropout,High
+3339,9670,1,24,1,0,0,4,4,10.428571428571429,Advertising & Marketing Mgmt,0.8923,Risiko Dropout,High
+3341,9670,1,20,0,1,0,5,4,13.0,Advertising & Marketing Mgmt,0.8558,Risiko Dropout,High
+3343,9119,1,19,1,0,0,1,2,10.0,Informatics Engineering,0.9739,Risiko Dropout,High
+3350,8014,1,26,1,0,0,6,6,11.666666666666666,Social Service (Evening),0.082,Potensi Lulus (Aman),Low
+3356,9119,1,20,1,0,0,1,3,12.6,Informatics Engineering,0.9715,Risiko Dropout,High
+3359,9147,0,21,1,0,0,4,5,12.0,Management,0.0935,Potensi Lulus (Aman),Low
+3366,9991,1,26,1,0,0,2,3,12.0,Management (Evening),0.9794,Risiko Dropout,High
+3368,9500,0,19,1,0,1,7,7,14.06,Nursing,0.0351,Potensi Lulus (Aman),Low
+3378,9147,0,19,1,0,0,4,3,11.714285714285714,Management,0.6822,Risiko Dropout,High
+3384,9085,0,19,1,0,0,2,3,11.333333333333334,Veterinary Nursing,0.9506,Risiko Dropout,High
+3389,9238,0,21,1,0,1,2,5,12.4,Social Service,0.2686,Potensi Lulus (Aman),Low
+3394,9147,0,19,1,0,0,4,3,14.5,Management,0.7054,Risiko Dropout,High
+3396,9147,0,18,1,0,0,0,4,13.25,Management,0.4762,Risiko Dropout,High
+3401,9670,0,20,1,0,0,6,5,13.6,Advertising & Marketing Mgmt,0.1032,Potensi Lulus (Aman),Low
+3404,9991,0,32,1,0,0,5,4,11.25,Management (Evening),0.1465,Potensi Lulus (Aman),Low
+3406,9853,0,19,1,0,0,5,5,11.8,Basic Education,0.5146,Risiko Dropout,High
+3410,9670,0,19,1,0,0,6,4,14.0,Advertising & Marketing Mgmt,0.1486,Potensi Lulus (Aman),Low
+3412,9147,0,18,1,0,0,1,0,0.0,Management,0.981,Risiko Dropout,High
+3415,9500,0,20,1,0,0,6,6,14.775,Nursing,0.2058,Potensi Lulus (Aman),Low
+3416,9773,0,19,1,0,0,6,6,12.5,Journalism & Communication,0.038,Potensi Lulus (Aman),Low
+3426,9147,0,24,1,0,0,5,2,11.0,Management,0.7561,Risiko Dropout,High
+3437,9991,0,29,1,0,0,8,9,10.333333333333334,Management (Evening),0.898,Risiko Dropout,High
+3440,9556,0,19,1,0,0,6,7,12.814285714285717,Oral Hygiene,0.045,Potensi Lulus (Aman),Low
+3441,9670,0,19,1,0,0,3,5,13.625,Advertising & Marketing Mgmt,0.3883,Potensi Lulus (Aman),Medium
+3450,9991,0,24,1,0,0,5,5,12.125,Management (Evening),0.0423,Potensi Lulus (Aman),Low
+3451,9500,0,28,1,1,0,4,5,13.5,Nursing,0.9348,Risiko Dropout,High
+3461,9500,0,38,1,0,0,5,5,13.126,Nursing,0.8677,Risiko Dropout,High
+3463,9853,0,19,1,0,0,3,5,11.8,Basic Education,0.7239,Risiko Dropout,High
+3466,9147,0,20,1,0,0,4,2,11.5,Management,0.8174,Risiko Dropout,High
+3468,9991,0,29,1,0,0,5,4,10.25,Management (Evening),0.3449,Potensi Lulus (Aman),Medium
+3469,9500,0,19,1,0,1,7,7,12.771428571428572,Nursing,0.0376,Potensi Lulus (Aman),Low
+3478,9238,1,28,1,1,0,7,1,10.0,Social Service,0.9723,Risiko Dropout,High
+3499,9003,1,27,1,0,0,0,0,0.0,Agronomy,0.9871,Risiko Dropout,High
+3508,9147,1,18,1,0,1,4,4,12.25,Management,0.1059,Potensi Lulus (Aman),Low
+3511,9130,1,20,1,0,0,5,2,15.0,Equinculture,0.9724,Risiko Dropout,High
+3515,9773,1,23,1,0,0,1,4,11.25,Journalism & Communication,0.9535,Risiko Dropout,High
+3523,9670,1,21,1,0,0,2,3,10.333333333333334,Advertising & Marketing Mgmt,0.9689,Risiko Dropout,High
+3524,9991,1,34,1,0,0,5,5,14.6,Management (Evening),0.0753,Potensi Lulus (Aman),Low
+3529,9500,1,20,1,0,0,5,7,13.475,Nursing,0.143,Potensi Lulus (Aman),Low
+3531,9003,1,24,1,0,0,8,9,13.11111111111111,Agronomy,0.1063,Potensi Lulus (Aman),Low
+3542,9991,1,39,1,0,0,4,4,12.75,Management (Evening),0.2601,Potensi Lulus (Aman),Low
+3543,9085,1,19,0,0,0,5,5,13.666666666666666,Veterinary Nursing,0.7493,Risiko Dropout,High
+3544,9991,1,38,1,0,0,2,3,11.333333333333334,Management (Evening),0.9845,Risiko Dropout,High
+3550,9500,1,21,1,0,0,6,5,12.16,Nursing,0.5001,Risiko Dropout,High
+3554,9670,1,19,1,1,0,6,5,13.2,Advertising & Marketing Mgmt,0.2942,Potensi Lulus (Aman),Low
+3556,9254,1,25,1,0,0,6,4,11.8,Tourism,0.3425,Potensi Lulus (Aman),Medium
+3558,9070,1,19,1,0,0,6,6,12.142857142857142,Communication Design,0.0517,Potensi Lulus (Aman),Low
+3560,9500,1,33,1,0,0,5,0,0.0,Nursing,0.9884,Risiko Dropout,High
+3573,9119,1,18,1,0,0,0,0,0.0,Informatics Engineering,0.9856,Risiko Dropout,High
+3583,9147,1,19,0,1,0,4,5,10.5,Management,0.9392,Risiko Dropout,High
+3590,9147,1,19,1,0,0,0,0,0.0,Management,0.98,Risiko Dropout,High
+3591,9500,1,18,1,0,0,7,7,13.154285714285717,Nursing,0.0648,Potensi Lulus (Aman),Low
+3594,9130,1,19,1,0,0,2,5,11.4,Equinculture,0.4424,Potensi Lulus (Aman),Medium
+3596,9003,1,22,1,0,0,3,3,12.75,Agronomy,0.9187,Risiko Dropout,High
+3603,9119,1,18,1,0,0,5,3,12.0,Informatics Engineering,0.6707,Risiko Dropout,High
+3607,171,1,22,1,0,0,0,0,0.0,Animation & Multimedia Design,0.556,Risiko Dropout,High
+3609,171,1,19,1,1,0,0,0,0.0,Animation & Multimedia Design,0.8848,Risiko Dropout,High
+3610,9119,1,19,1,0,0,2,3,11.6,Informatics Engineering,0.9755,Risiko Dropout,High
+3614,9119,1,24,1,1,0,7,6,11.833333333333334,Informatics Engineering,0.2719,Potensi Lulus (Aman),Low
+3616,9119,1,18,0,0,1,5,5,14.2,Informatics Engineering,0.4102,Potensi Lulus (Aman),Medium
+3625,9238,0,20,1,0,0,1,1,13.0,Social Service,0.9613,Risiko Dropout,High
+3627,9773,0,18,1,0,1,6,5,11.2,Journalism & Communication,0.1695,Potensi Lulus (Aman),Low
+3632,9238,0,21,1,1,0,3,2,12.5,Social Service,0.9627,Risiko Dropout,High
+3637,9853,0,33,0,1,0,7,6,12.666666666666666,Basic Education,0.6028,Risiko Dropout,High
+3646,9085,0,26,1,0,0,3,4,12.8,Veterinary Nursing,0.892,Risiko Dropout,High
+3651,9670,0,21,1,0,0,5,4,13.25,Advertising & Marketing Mgmt,0.2578,Potensi Lulus (Aman),Low
+3653,9085,0,20,1,0,0,6,5,11.8,Veterinary Nursing,0.0756,Potensi Lulus (Aman),Low
+3659,9085,0,20,1,0,0,2,4,11.25,Veterinary Nursing,0.5492,Risiko Dropout,High
+3665,9003,1,43,1,0,0,6,5,12.142857142857142,Agronomy,0.1379,Potensi Lulus (Aman),Low
+3681,9147,1,26,1,0,0,5,5,10.2,Management,0.1441,Potensi Lulus (Aman),Low
+3689,9130,1,33,1,0,0,1,3,14.0,Equinculture,0.9757,Risiko Dropout,High
+3697,9254,1,19,1,0,0,5,2,10.5,Tourism,0.9721,Risiko Dropout,High
+3700,9070,1,18,1,0,0,6,5,11.4,Communication Design,0.1241,Potensi Lulus (Aman),Low
+3701,9147,1,21,1,1,1,5,3,12.833333333333334,Management,0.3339,Potensi Lulus (Aman),Medium
+3715,9147,1,20,1,0,0,2,2,12.5,Management,0.9786,Risiko Dropout,High
+3720,9003,1,19,1,0,0,1,0,0.0,Agronomy,0.9863,Risiko Dropout,High
+3736,9119,1,24,1,0,1,5,4,14.0,Informatics Engineering,0.2588,Potensi Lulus (Aman),Low
+3737,9254,1,21,1,0,0,5,2,11.5,Tourism,0.9695,Risiko Dropout,High
+3741,9119,1,28,1,0,1,3,5,12.428571428571429,Informatics Engineering,0.2896,Potensi Lulus (Aman),Low
+3743,9085,0,28,1,0,0,6,4,15.6,Veterinary Nursing,0.4292,Potensi Lulus (Aman),Medium
+3758,9085,0,20,1,0,0,5,4,12.0,Veterinary Nursing,0.3861,Potensi Lulus (Aman),Medium
+3768,9853,0,23,1,0,0,5,5,11.6,Basic Education,0.4052,Potensi Lulus (Aman),Medium
+3778,9085,0,23,1,0,0,4,2,13.5,Veterinary Nursing,0.9651,Risiko Dropout,High
+3779,9556,0,25,1,0,0,3,3,11.666666666666666,Oral Hygiene,0.9683,Risiko Dropout,High
+3783,9500,0,19,1,0,1,5,6,12.385714285714286,Nursing,0.1317,Potensi Lulus (Aman),Low
+3785,9003,1,20,1,0,1,3,3,11.666666666666666,Agronomy,0.8417,Risiko Dropout,High
+3788,9003,1,19,1,0,0,5,6,11.333333333333334,Agronomy,0.1336,Potensi Lulus (Aman),Low
+3810,9500,0,18,1,0,1,5,5,12.86,Nursing,0.4524,Potensi Lulus (Aman),Medium
+3815,9500,0,18,1,0,0,7,7,12.820000000000002,Nursing,0.0943,Potensi Lulus (Aman),Low
+3820,9003,1,22,1,0,0,5,2,11.5,Agronomy,0.9581,Risiko Dropout,High
+3824,9119,1,18,1,0,0,0,1,15.0,Informatics Engineering,0.9521,Risiko Dropout,High
+3831,9670,1,19,1,0,0,5,5,13.25,Advertising & Marketing Mgmt,0.2107,Potensi Lulus (Aman),Low
+3832,9070,1,34,1,0,0,7,7,11.857142857142858,Communication Design,0.9523,Risiko Dropout,High
+3840,9254,1,19,1,0,1,6,3,11.666666666666666,Tourism,0.5138,Risiko Dropout,High
+3841,9238,1,20,1,0,0,4,3,11.333333333333334,Social Service,0.9401,Risiko Dropout,High
+3886,9254,0,20,1,0,1,6,5,15.0,Tourism,0.0747,Potensi Lulus (Aman),Low
+3887,9238,0,19,1,0,1,4,4,10.75,Social Service,0.1698,Potensi Lulus (Aman),Low
+3890,9853,0,21,1,1,0,7,6,12.5,Basic Education,0.1889,Potensi Lulus (Aman),Low
+3891,9670,0,18,1,0,0,6,6,13.428571428571429,Advertising & Marketing Mgmt,0.0452,Potensi Lulus (Aman),Low
+3894,9500,0,21,1,0,0,4,5,13.82,Nursing,0.725,Risiko Dropout,High
+3896,9070,1,22,1,0,0,1,0,0.0,Communication Design,0.9859,Risiko Dropout,High
+3899,9147,0,33,1,0,0,5,5,11.25,Management,0.709,Risiko Dropout,High
+3901,9254,0,20,1,0,1,4,3,11.0,Tourism,0.9041,Risiko Dropout,High
+3902,9147,0,35,1,0,0,4,4,11.857142857142858,Management,0.2131,Potensi Lulus (Aman),Low
+3907,9238,0,22,1,0,0,4,3,13.666666666666666,Social Service,0.9384,Risiko Dropout,High
+3910,9773,0,20,1,0,0,6,5,11.6,Journalism & Communication,0.1777,Potensi Lulus (Aman),Low
+3918,9670,0,20,1,0,0,3,3,13.0,Advertising & Marketing Mgmt,0.8169,Risiko Dropout,High
+3924,171,1,21,1,1,0,11,9,11.7,Animation & Multimedia Design,0.4055,Potensi Lulus (Aman),Medium
+3925,9147,1,23,1,0,0,1,0,0.0,Management,0.9892,Risiko Dropout,High
+3929,9003,0,24,1,0,0,5,4,11.25,Agronomy,0.5933,Risiko Dropout,High
+3933,9147,0,19,1,1,0,1,2,10.0,Management,0.9855,Risiko Dropout,High
+3935,9254,0,19,1,0,0,4,4,12.5,Tourism,0.6229,Risiko Dropout,High
+3937,9254,0,22,1,0,0,4,2,13.5,Tourism,0.9714,Risiko Dropout,High
+3940,9147,0,36,1,0,0,3,4,13.375,Management,0.6297,Risiko Dropout,High
+3967,9500,0,20,1,0,1,0,0,0.0,Nursing,0.9642,Risiko Dropout,High
+3979,9773,0,40,1,0,0,5,5,12.6,Journalism & Communication,0.2656,Potensi Lulus (Aman),Low
+4011,9147,0,19,1,0,0,3,3,10.5,Management,0.8212,Risiko Dropout,High
+4024,9556,0,20,1,0,0,0,2,11.666666666666666,Oral Hygiene,0.9721,Risiko Dropout,High
+4025,9991,0,38,1,0,1,5,5,11.4,Management (Evening),0.083,Potensi Lulus (Aman),Low
+4031,171,1,19,1,0,1,12,10,12.818181818181818,Animation & Multimedia Design,0.0866,Potensi Lulus (Aman),Low
+4037,9238,0,21,1,0,1,1,5,11.4,Social Service,0.308,Potensi Lulus (Aman),Medium
+4043,9500,0,18,1,0,0,7,7,12.285714285714286,Nursing,0.0486,Potensi Lulus (Aman),Low
+4053,9070,0,19,1,0,0,5,6,12.75,Communication Design,0.0545,Potensi Lulus (Aman),Low
+4057,9003,0,22,1,0,0,6,4,13.666666666666666,Agronomy,0.1393,Potensi Lulus (Aman),Low
+4064,171,0,22,1,1,0,12,11,11.25,Animation & Multimedia Design,0.8077,Risiko Dropout,High
+4065,8014,0,20,1,0,0,6,5,14.0,Social Service (Evening),0.0847,Potensi Lulus (Aman),Low
+4072,9238,0,31,1,0,0,6,6,13.0,Social Service,0.0735,Potensi Lulus (Aman),Low
+4079,9670,0,18,1,0,1,6,5,12.8,Advertising & Marketing Mgmt,0.0885,Potensi Lulus (Aman),Low
+4081,9085,0,21,1,1,0,2,4,11.0,Veterinary Nursing,0.9223,Risiko Dropout,High
+4082,9254,0,19,1,0,0,4,4,12.0,Tourism,0.5765,Risiko Dropout,High
+4087,9500,0,25,1,0,1,7,7,13.29,Nursing,0.0431,Potensi Lulus (Aman),Low
+4088,9991,0,33,1,0,0,8,9,10.444444444444445,Management (Evening),0.258,Potensi Lulus (Aman),Low
+4100,9556,0,20,1,0,0,7,8,12.625,Oral Hygiene,0.0433,Potensi Lulus (Aman),Low
+4103,9147,0,19,1,0,0,5,4,11.75,Management,0.1112,Potensi Lulus (Aman),Low
+4115,9070,0,20,1,0,0,6,3,13.333333333333334,Communication Design,0.416,Potensi Lulus (Aman),Medium
+4116,9085,0,18,0,0,0,6,6,12.5,Veterinary Nursing,0.5389,Risiko Dropout,High
+4124,9085,0,19,1,0,1,2,5,11.4,Veterinary Nursing,0.1881,Potensi Lulus (Aman),Low
+4125,9500,0,24,1,0,1,7,7,11.971428571428572,Nursing,0.0274,Potensi Lulus (Aman),Low
+4126,9085,0,19,1,0,0,3,4,13.5,Veterinary Nursing,0.396,Potensi Lulus (Aman),Medium
+4132,9085,0,21,1,0,0,8,8,12.2,Veterinary Nursing,0.3149,Potensi Lulus (Aman),Medium
+4133,9254,0,18,1,0,0,5,5,11.6,Tourism,0.1001,Potensi Lulus (Aman),Low
+4143,9556,0,24,1,0,0,5,7,12.15,Oral Hygiene,0.1221,Potensi Lulus (Aman),Low
+4144,9556,0,22,1,0,0,6,8,11.8375,Oral Hygiene,0.1465,Potensi Lulus (Aman),Low
+4147,9085,0,44,0,0,1,4,2,10.0,Veterinary Nursing,0.9614,Risiko Dropout,High
+4148,9147,0,20,1,0,0,2,2,11.0,Management,0.9789,Risiko Dropout,High
+4153,171,0,19,1,1,0,0,0,0.0,Animation & Multimedia Design,0.6976,Risiko Dropout,High
+4156,9500,0,18,1,0,1,7,7,13.242857142857144,Nursing,0.0283,Potensi Lulus (Aman),Low
+4161,9254,0,18,0,0,0,5,5,11.8,Tourism,0.7894,Risiko Dropout,High
+4166,9991,0,21,1,0,1,4,4,11.8,Management (Evening),0.0627,Potensi Lulus (Aman),Low
+4170,9853,0,20,1,0,0,4,3,11.333333333333334,Basic Education,0.9626,Risiko Dropout,High
+4171,9238,0,18,1,0,1,0,4,11.0,Social Service,0.5342,Risiko Dropout,High
+4172,9147,0,18,1,0,0,1,1,14.0,Management,0.9769,Risiko Dropout,High
+4177,9085,0,27,1,1,0,6,5,12.0,Veterinary Nursing,0.4088,Potensi Lulus (Aman),Medium
+4180,9853,0,18,1,1,0,4,3,10.666666666666666,Basic Education,0.9861,Risiko Dropout,High
+4185,9991,0,20,1,0,0,0,0,0.0,Management (Evening),0.9815,Risiko Dropout,High
+4186,9085,0,19,1,0,0,3,4,11.75,Veterinary Nursing,0.5468,Risiko Dropout,High
+4191,9085,0,20,1,0,0,6,4,11.5,Veterinary Nursing,0.1436,Potensi Lulus (Aman),Low
+4192,9853,0,22,1,0,0,4,5,11.6,Basic Education,0.6408,Risiko Dropout,High
+4198,9853,0,22,1,0,0,3,4,10.25,Basic Education,0.9125,Risiko Dropout,High
+4202,171,0,20,1,0,0,0,0,0.0,Animation & Multimedia Design,0.473,Risiko Dropout,High
+4218,9773,0,18,1,0,0,6,6,13.333333333333334,Journalism & Communication,0.0747,Potensi Lulus (Aman),Low
+4228,8014,0,45,1,0,0,5,5,13.0,Social Service (Evening),0.1922,Potensi Lulus (Aman),Low
+4231,9991,0,25,1,1,0,4,4,12.0,Management (Evening),0.6389,Risiko Dropout,High
+4234,9147,1,20,1,0,0,3,4,11.25,Management,0.5515,Risiko Dropout,High
+4235,9238,1,22,1,0,0,4,3,11.0,Social Service,0.9784,Risiko Dropout,High
+4237,9500,1,20,1,0,0,6,6,13.016666666666666,Nursing,0.0836,Potensi Lulus (Aman),Low
+4243,9070,0,18,1,0,0,6,6,10.375,Communication Design,0.1542,Potensi Lulus (Aman),Low
+4257,9670,0,21,1,0,0,3,4,12.75,Advertising & Marketing Mgmt,0.4134,Potensi Lulus (Aman),Medium
+4266,171,1,21,1,0,0,0,0,0.0,Animation & Multimedia Design,0.3936,Potensi Lulus (Aman),Medium
+4269,9070,1,18,1,0,0,6,1,10.0,Communication Design,0.9515,Risiko Dropout,High
+4273,9085,1,18,1,0,0,3,3,12.666666666666666,Veterinary Nursing,0.867,Risiko Dropout,High
+4274,9254,1,25,1,0,0,6,5,12.6,Tourism,0.1704,Potensi Lulus (Aman),Low
+4275,9119,1,18,1,0,0,4,3,12.333333333333334,Informatics Engineering,0.9057,Risiko Dropout,High
+4281,9085,1,21,1,0,0,3,0,0.0,Veterinary Nursing,0.9863,Risiko Dropout,High
+4284,9556,1,24,1,0,1,6,7,11.857142857142858,Oral Hygiene,0.0391,Potensi Lulus (Aman),Low
+4285,9147,1,22,1,0,0,4,3,11.0,Management,0.8102,Risiko Dropout,High
+4295,9003,1,28,1,0,0,8,6,11.0,Agronomy,0.9241,Risiko Dropout,High
+4311,9119,1,18,1,0,0,0,1,10.0,Informatics Engineering,0.9868,Risiko Dropout,High
+4320,9147,1,21,1,1,0,3,4,11.25,Management,0.8599,Risiko Dropout,High
+4321,9991,0,28,1,0,0,4,4,12.0,Management (Evening),0.2194,Potensi Lulus (Aman),Low
+4335,9147,0,21,1,0,0,3,2,12.5,Management,0.9781,Risiko Dropout,High
+4336,9773,0,20,1,0,0,1,1,17.0,Journalism & Communication,0.9952,Risiko Dropout,High
+4338,9670,0,18,1,0,1,3,4,12.5,Advertising & Marketing Mgmt,0.3025,Potensi Lulus (Aman),Medium
+4343,9500,0,18,1,0,0,5,6,12.571428571428571,Nursing,0.4742,Risiko Dropout,High
+4354,9991,0,30,1,0,0,3,4,12.8,Management (Evening),0.6665,Risiko Dropout,High
+4364,9238,0,18,1,0,0,4,4,10.75,Social Service,0.5856,Risiko Dropout,High
+4369,9500,1,18,1,0,0,6,6,11.833333333333334,Nursing,0.077,Potensi Lulus (Aman),Low
+4373,9238,0,19,1,0,0,2,6,10.833333333333334,Social Service,0.5694,Risiko Dropout,High
+4381,9238,0,20,1,0,0,0,0,0.0,Social Service,0.9701,Risiko Dropout,High
+4391,9500,0,32,1,0,0,7,7,12.06375,Nursing,0.1318,Potensi Lulus (Aman),Low
+4392,9147,0,18,1,0,0,4,5,11.0,Management,0.153,Potensi Lulus (Aman),Low
+4397,9853,0,21,1,0,0,5,3,11.666666666666666,Basic Education,0.8073,Risiko Dropout,High
+4402,9853,1,18,1,0,0,5,6,13.0,Basic Education,0.1684,Potensi Lulus (Aman),Low
+4406,9070,1,20,1,0,0,4,2,11.333333333333334,Communication Design,0.9789,Risiko Dropout,High
+4412,9070,1,19,1,0,1,4,5,12.2,Communication Design,0.2211,Potensi Lulus (Aman),Low
+4413,33,1,25,1,0,0,5,2,13.0,Biofuel Production Technologies,0.9804,Risiko Dropout,High
